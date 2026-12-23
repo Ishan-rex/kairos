@@ -1,0 +1,217 @@
+text,label
+search the web for the latest FastAPI release notes,web_search
+look up current Python 3.14 features online,web_search
+find recent news about PostgreSQL 18 benchmarks,web_search
+google the Render free tier spin down time,web_search
+search online for Neon vs Supabase free postgres limits,web_search
+what is the latest version of PyTorch released recently,web_search
+look up Groq free tier rate limits in December 2026,web_search
+search the internet for Upstash Redis pricing plans,web_search
+find official docs for Google GenAI streaming function calling,web_search
+research top 5 backend engineering interview questions this year,web_search
+check current gold price in India today,web_search
+search for Vite 6 migration guide documentation,web_search
+find comparisons between SSE and WebSockets for LLM chat,web_search
+look up recent OpenRouter free models supporting tool calling,web_search
+search web for Pyodide module worker documentation,web_search
+find tutorials on Alembic migrations with FastAPI,web_search
+what happened in tech news today search online,web_search
+search for best open source OCR libraries on GitHub,web_search
+compare SQLite WAL mode vs PostgreSQL online,web_search
+look up Argon2 recommended parameters from OWASP,web_search
+search for recent changes in Ollama OpenAI compatibility,web_search
+find articles about prompt injection defenses for agents,web_search
+look up weather forecast for Lucknow tomorrow,web_search
+search latest Kaggle competition rankings,web_search
+check online documentation for Redis sorted sets ZREMRANGEBYSCORE,web_search
+find the official React 19 upgrade guide URL,web_search
+search web for top internship portals for CS undergraduates,web_search
+browse for free LLM API providers without credit card,web_search
+search recent benchmark scores for Qwen3 tool calling,web_search
+find sources explaining JWT HttpOnly cookies vs localStorage,web_search
+search the web for Docker multi-stage Python slim builds,web_search
+lookup Pydantic v2 field_validator examples online,web_search
+schedule a mock technical interview tomorrow at 6 PM IST,calendar
+add a study session to my calendar for Friday 10 AM,calendar
+list my upcoming calendar events this week,calendar
+what meetings do I have on my schedule tomorrow,calendar
+book a 45 minute DSA practice block on December 24 from 19:00 to 19:45,calendar
+create a calendar event titled Placement Cell Briefing at 11:00 AM,calendar
+cancel event #3 from my calendar,calendar
+delete my Friday review meeting on the schedule,calendar
+am I free tomorrow afternoon check my calendar,calendar
+show all events between December 23 and December 30,calendar
+put a project demo reminder on Monday at 3 PM +05:30,calendar
+schedule team standup daily sync on Google Meet at 9:30 AM,calendar
+remove the canceled dentist appointment event id 5,calendar
+remind me about the hackathon deadline on Saturday 8 PM,calendar
+add exam prep slot for DBMS on Wednesday 4 to 6 PM,calendar
+check what is scheduled next Monday,calendar
+set up a 1 hour system design review call tonight,calendar
+list the next 10 events on my agenda,calendar
+create an appointment for laptop charger pickup tomorrow at 5 PM,calendar
+move or delete calendar event number 7,calendar
+plan a coding sprint on Sunday morning from 9 AM to 12 PM,calendar
+show upcoming deadlines and meetings in my calendar,calendar
+schedule resume review with mentor next Tuesday 7 PM IST,calendar
+add birthday dinner event at 8:30 PM on December 28,calendar
+delete the duplicate standup event on my calendar,calendar
+book 30 min break after my afternoon lab,calendar
+do I have anything on December 25,calendar
+add train departure from Delhi to Lucknow on Friday at 6:15 AM,calendar
+create calendar invite for viva presentation room 204,calendar
+clear the test event #2 from my schedule,calendar
+what events are coming up in the next 3 days,calendar
+reserve 2 hours tomorrow morning for deep work on AgentDesk,calendar
+create a note titled SQL Indexing with B-Tree and GIN details,notes
+save this idea to my notes tagged startup,notes
+search my notes for Redis caching patterns,notes
+list all saved notes I have right now,notes
+write down a quick note about Argon2 password hashing,notes
+delete note #4 because it is outdated,notes
+what notes did I save about FastAPI last time,notes
+add a note called Interview Checklist covering JWT and Docker,notes
+save a summary note of our meeting action items,notes
+find notes mentioning PostgreSQL composite indexes,notes
+jot down groceries milk eggs coffee bread in my notes,notes
+store my API deployment checklist as a note tagged devops,notes
+remove note id 9 from my notes database,notes
+check if I already have a note on system design,notes
+save a bookmark note for the Upstash TLS rediss URL format,notes
+create a tagged note for operating systems deadlock notes,notes
+show me my 5 most recent saved notes,notes
+keep a note with talking points for HR behavioral round,notes
+look through my notes for anything about LeetCode graphs,notes
+append reminder ideas into a new note called Weekend Tasks,notes
+save this formula list under tag exams in notes,notes
+find the note titled Temp Draft and delete it,notes
+capture a note about fixing role tool bug in google-genai,notes
+search notes matching keyword deployment,notes
+make a personal note about my project GitHub repo checklist,notes
+save key takeaways from lecture PDF into notes,notes
+read back the notes I tagged interview,notes
+create a note listing my certifications and completion dates,notes
+erase note number 12 safely,notes
+save a quick thought about building a portfolio demo GIF,notes
+retrieve my saved study notes on transformers,notes
+add a note with C++ STL vector and priority queue syntax,notes
+write a Python FastAPI sliding window rate limiter middleware,code
+generate C++ code for Dijkstra shortest path using priority queue,code
+write a JavaScript debounce hook for React search inputs,code
+create a SQL query with CTE and window function to rank top salaries,code
+implement binary search on a rotated sorted array in C++,code
+write a pytest unit test mocking an HTTP API with httpx,code
+code a Python script to compute p50 p95 p99 latency percentiles,code
+generate a clean Dockerfile for a FastAPI app with python 3.12 slim,code
+write a bash script to back up a PostgreSQL database with pg_dump,code
+implement LRU cache in Python using OrderedDict,code
+fix this Python traceback and rewrite the async generator cleanly,code
+write C++ code for array leaders and matrix zeroing algorithms,code
+create a reusable Python retry decorator with exponential backoff and jitter,code
+generate TypeScript types and fetch helper for an SSE stream,code
+write a Redis sorted set rate limiter function in Python,code
+implement merge sort and quicksort comparison script in C++,code
+write a SQL migration adding composite index on user_id and created_at,code
+build a Python CLI parser using argparse to evaluate JSON test cases,code
+generate a JWT encode decode helper using PyJWT and Argon2,code
+write a pure Python palindrome and Armstrong number checker for Pyodide,code
+refactor this Flask route into FastAPI with Pydantic v2 validation,code
+write a Python scikit-learn TF-IDF logistic regression training script,code
+create a GitHub Actions YAML workflow running ruff and pytest,code
+implement topological sort using Kahn algorithm in Python,code
+write a JavaScript function to parse Server-Sent Events chunks,code
+debug why my React useEffect fires twice in strict mode,code
+code a Fibonacci generator with memoization and print output,code
+write SQL schema with foreign keys ON DELETE CASCADE for users and logs,code
+generate Python code to send multipart image bytes to Gemini API,code
+write unit tests for Pydantic model rejecting extra forbidden fields,code
+create a C++ trie data structure for prefix autocomplete,code
+write a Python regex sanitizer for cleaning user tags,code
+build me an interactive dark mode Pomodoro focus timer HTML widget,html
+create a live CGPA calculator web app in a single HTML file,html
+design an interactive expense splitter widget with inline CSS and JS,html
+build a responsive flashcard study app as standalone HTML,html
+make a live typing speed test game with HTML CSS and JavaScript,html
+create a visual sorting algorithm animation widget in HTML,html
+build an interactive unit converter dashboard in one HTML page,html
+turn this UI mockup screenshot into a working HTML and CSS widget,html
+generate a single-file Kanban task board web widget with drag or buttons,html
+build a live JSON formatter and validator webpage using inline JS,html
+create an interactive EMI loan calculator with sliders in HTML,html
+make a mini digital stopwatch with lap recording as an HTML app,html
+build a Markdown live preview side-by-side HTML widget,html
+design a dark theme quiz game webpage with score tracker,html
+create an interactive color palette picker and hex copy widget in HTML,html
+build a habit streak tracker webpage stored in JS memory,html
+make a live password strength meter HTML widget,html
+build an interactive world clock showing IST UTC EST in HTML,html
+create a visual binary tree traversal demo webpage in HTML/JS,html
+build a simple snake game in a single self-contained HTML file,html
+design a clean resume preview card widget in HTML and CSS,html
+make an interactive regex tester web widget with highlight output,html
+build a live tip and bill calculator HTML widget,html
+create a clickable memory card matching game in HTML CSS JS,html
+build an interactive ASCII art banner generator widget in HTML,html
+make a daily water intake counter webpage with progress bar,html
+design a landing hero banner mockup as a standalone HTML page,html
+create an interactive matrix multiplication playground widget in HTML,html
+build a live countdown timer to exam day in one HTML file,html
+recreate this dashboard card screenshot as an interactive HTML widget,html
+write a crisp follow-up email after an AI/ML Software Engineer interview,document
+draft a professional cold email applying for a backend engineering internship,document
+write a polished GitHub README document for AgentDesk Pro,document
+create a structured Markdown study guide for DBMS normalization,document
+draft a project proposal report explaining an AI early warning system,document
+write a cover letter highlighting FastAPI Redis and Docker experience,document
+prepare a 2 minute verbal pitch script summarizing my resume projects,document
+write a concise blog post explaining why SSE beats WebSockets for chat,document
+draft an architecture decision record ADR comparing Neon vs Render Postgres,document
+write a detailed meeting agenda document for our capstone review,document
+create a Markdown interview cheat sheet on REST API design and status codes,document
+draft a polite email requesting an internship start date extension,document
+write a LinkedIn post announcing the launch of AgentDesk Pro,document
+prepare a technical documentation page for our API endpoints,document
+write an executive summary comparing ML evaluation metrics precision and recall,document
+draft a postmortem report template for a 503 API outage,document
+create a weekly revision timetable document in Markdown format,document
+write a professional thank you letter to a college faculty advisor,document
+draft release notes for AgentDesk Pro v4 multi-provider support,document
+write a structured essay on ethical risks of autonomous AI agents,document
+create a checklist document for deploying a FastAPI app to Render,document
+draft a clear onboarding guide for new open source contributors,document
+write a short speech introducing our hackathon prototype to judges,document
+prepare a Q&A FAQ document for recruiters visiting our live demo,document
+write a professional message to a recruiter on LinkedIn,document
+draft a formal leave application email to my college department,document
+create a structured product requirements doc PRD for a note assistant,document
+write a clear comparison report between SQL and NoSQL databases,document
+draft a polite follow-up message asking for internship feedback,document
+prepare a Markdown handbook covering Linux Git and CI/CD basics,document
+hello there,general
+hi what can you do,general
+thanks that worked great,general
+explain what a REST API is in simple words,general
+what is the difference between a process and a thread,general
+help me understand time complexity of merge sort,general
+good morning AgentDesk,general
+how does garbage collection work conceptually,general
+give me a quick analogy for how DNS works,general
+why do we normalize relational database tables,general
+explain overfitting vs underfitting like I am a beginner,general
+tell me a clean programming joke,general
+summarize the pros and cons of microservices vs monoliths,general
+how does HTTPS encryption protect my password,general
+what is a hash collision and how do hash maps handle it,general
+explain ACID properties in databases briefly,general
+what is the intuition behind gradient descent,general
+how do neural networks learn weights during backpropagation,general
+what is the CAP theorem in distributed systems,general
+compare TCP and UDP simply,general
+help me brainstorm three hackathon project ideas,general
+how does Docker differ from a virtual machine,general
+what does idempotency mean in HTTP APIs,general
+explain sliding window technique in DSA,general
+why is Argon2 preferred over MD5 or SHA-256 for passwords,general
+great job thank you so much,general
+who are you and which tools do you support,general
+can you clarify what you meant in your previous message,general

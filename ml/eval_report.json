@@ -1,0 +1,108 @@
+{
+  "intent_router": {
+    "model_bytes": 223067,
+    "samples": 216,
+    "features": 2374,
+    "cv_folds": 5,
+    "accuracy": 0.8935,
+    "macro_precision": 0.9009,
+    "macro_recall": 0.8918,
+    "macro_f1": 0.8936,
+    "classes": [
+      "calendar",
+      "code",
+      "document",
+      "general",
+      "html",
+      "notes",
+      "web_search"
+    ],
+    "confusion_matrix": [
+      [
+        30,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        29,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        4,
+        23,
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        23,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        29,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        31,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        28
+      ]
+    ]
+  },
+  "injection_guard": {
+    "model_bytes": 59946,
+    "samples": 124,
+    "features": 1678,
+    "cv_folds": 5,
+    "accuracy": 0.9355,
+    "precision": 0.9808,
+    "recall": 0.8793,
+    "f1": 0.9273,
+    "roc_auc": 0.9862,
+    "threshold": 0.55,
+    "confusion_matrix": [
+      [
+        65,
+        1
+      ],
+      [
+        7,
+        51
+      ]
+    ]
+  }
+}

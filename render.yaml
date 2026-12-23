@@ -1,0 +1,68 @@
+# Render Blueprint for KAIROS v5
+# Connects your GitHub repo to auto-deploy both the FastAPI backend and React static frontend.
+# Permanent free data stores:
+#   - DATABASE_URL: Neon Postgres (https://neon.com) — permanent free tier, no 30-day expiry
+#   - REDIS_URL:    Upstash Redis (https://upstash.com) — optional; falls back to memory cache if empty
+# Free multi-provider keys (only GEMINI_API_KEY is required; others unlock dropdown options & failover):
+#   - GROQ_API_KEY:       https://console.groq.com/keys
+#   - OPENROUTER_API_KEY: https://openrouter.ai/keys
+
+services:
+  - type: web
+    name: kairos-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: REDIS_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash
+      - key: GEMINI_FALLBACK_MODELS
+        value: gemini-3.5-flash-lite,gemini-3-flash-preview
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENROUTER_MODEL
+        value: openrouter/free
+      - key: OLLAMA_ENABLED
+        value: "false"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: AUTO_CREATE_TABLES
+        value: "true"
+      - key: ENABLE_DEMO_ACCOUNT
+        value: "true"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.12.9"
+
+  - type: web
+    name: kairos-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    autoDeployTrigger: commit
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_URL
+        fromService:
+          type: web
+          name: kairos-api
+          property: host
